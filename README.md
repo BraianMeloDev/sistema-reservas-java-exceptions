@@ -26,9 +26,9 @@ Com este projeto, busquei aprimorar conhecimentos em:
 
 src/
 ├── application/
-│ └── Program.java # Classe principal com a execução do programa
+│   └── Program.java          # Classe principal com a execução do programa
 ├── model/
-│ ├── entities/
-│ │ └── Reservation.java # Lógica da reserva e validações
-│ └── exceptions/
-│ └── DomainException.java # Exceção personalizada para regras de negócio
+│   ├── entities/
+│   │   └── Reservation.java  # Lógica da reserva e validações
+│   └── exceptions/
+│       └── DomainException.java  # Exceção personalizada para regras de negócio
